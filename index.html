@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIDEO - Que du Naturel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="home">
+        <nav>
+            <div class="logo">KIDEO</div>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#services">Nos Services</a></li>
+                <li><a href="#vision">Notre Vision</a></li>
+                <li><a href="#order">Commander</a></li>
+            </ul>
+            <a class="whatsapp-btn" href="https://wa.me/2290196629792" target="_blank">WhatsApp</a>
+        </nav><center><img src="logo-removebg-preview.png" alt=""></center>
+
+        <div class="header-content animate">
+            <h1>KIDEO</h1>
+            <p>Que du Naturel</p>
+            <a href="#order" class="btn">Commander maintenant</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="animate">
+        <h2>À propos de KIDEO</h2>
+        <p>KIDEO, situé à Porto-Novo, transforme des jus de fruits naturels et de l’eau pure. Santé et fraîcheur dans
+            chaque gorgée.</p>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="animate">Nos Produits</h2>
+        <div class="services-container">
+            <div class="service-card animate card-baobab">
+                <img src="images/baobab.jpg" alt="Jus de Baobab">
+                <h3>Jus de Baobab</h3>
+                <p>Riche en vitamines et naturel</p>
+            </div>
+            <div class="service-card animate card-bissap">
+                <img src="images/bissap.jpg" alt="Jus de Bissap">
+                <h3>Jus de Bissap</h3>
+                <p>Saveur traditionnelle et rafraîchissante</p>
+            </div>
+            <div class="service-card animate card-ananas">
+                <img src="images/ananas.jpg" alt="Jus d’Ananas">
+                <h3>Jus d’Ananas</h3>
+                <p>Délicieusement sucré et énergisant</p>
+            </div>
+            <div class="service-card animate card-gingembre">
+                <img src="images/gingembre.jpg" alt="Jus de Gingembre">
+                <h3>Jus de Gingembre</h3>
+                <p>Piquant et stimulant</p>
+            </div>
+            <div class="service-card animate card-pasteque">
+                <img src="images/pasteque.jpg" alt="Jus de Pastèque">
+                <h3>Jus de Pastèque</h3>
+                <p>Hydratant et naturellement doux</p>
+            </div>
+            <div class="service-card animate card-eau">
+                <img src="images/eau.jpg" alt="Eau Naturelle KIDEO">
+                <h3>Eau Naturelle</h3>
+                <p>Pure, saine et rafraîchissante</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="animate">
+        <h2>Notre Vision</h2>
+        <p>Promouvoir un mode de vie sain avec des produits 100% naturels et respectueux de l'environnement.</p>
+    </section>
+
+    <!-- Order Section -->
+    <section id="order" class="animate">
+        <h2>Commander</h2>
+        <p>Contactez-nous sur WhatsApp pour passer votre commande :</p>
+        <a class="btn whatsapp-btn-order" href="https://wa.me/2290196629792" target="_blank">Commander via WhatsApp</a>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="animate">
+        <p>© 2026 KIDEO - Que du Naturel | Porto-Novo, Bénin</p>
+        <p>WhatsApp : <a href="https://wa.me/2290196629792" target="_blank">+229 0196629792</a></p>
+    </footer>
+
+    <script>
+        // Scroll animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, { threshold: 0.2 });
+
+        document.querySelectorAll('.animate').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>

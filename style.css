@@ -1,0 +1,90 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navigation */
+header {
+    background: linear-gradient(135deg, #6173c2, #ff4e50);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    position: absolute;
+    top: 20px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo { font-size: 2rem; font-weight: 700; }
+nav ul { list-style: none; display: flex; gap: 20px; }
+nav ul li a { color: white; text-decoration: none; font-weight: 600; transition: 0.3s; }
+nav ul li a:hover { color: #bac0df; }
+nav .whatsapp-btn {
+    background: #25D366; color: white; padding: 10px 15px; border-radius: 5px; font-weight: bold; text-decoration: none; transition: 0.3s;
+}
+nav .whatsapp-btn:hover { background: #128c7e; }
+
+/* Header content */
+.header-content h1 { font-size: 4rem; margin-bottom: 10px; opacity:0; transform:translateY(50px); transition:1s; }
+.header-content p { font-size: 1.5rem; margin-bottom:20px; opacity:0; transform:translateY(50px); transition:1s; }
+.header-content .btn { opacity:0; transform:translateY(50px); transition:1s; }
+
+/* Scroll animation */
+.show { opacity: 1 !important; transform: translateY(0px) !important; }
+
+/* Sections */
+section { padding: 80px 20px; text-align:center; }
+section h2 { font-size:2.5rem; margin-bottom:20px; color:#ff4e50; }
+section p { max-width:700px; margin:auto; margin-bottom:40px; font-size:1.1rem; }
+
+/* Services */
+.services-container { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+.service-card {
+    padding:20px; border-radius:10px; width:250px; color:white; box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s; opacity:0; transform:translateY(50px); text-align:center;
+}
+.service-card img { width:100%; border-radius:10px; margin-bottom:15px; }
+.service-card:hover { transform:translateY(-10px); box-shadow:0 10px 20px rgba(0,0,0,0.3); }
+
+/* Couleurs par jus */
+.card-baobab { background:#a0522d; }
+.card-bissap { background:#d32f2f; }
+.card-ananas { background:#ffeb3b; color:#333; }
+.card-gingembre { background:#ff9800; }
+.card-pasteque { background:#4caf50; }
+.card-eau { background:#03a9f4; }
+
+/* Buttons */
+.btn { background:#ff7f50; color:white; padding:12px 25px; border-radius:5px; font-weight:bold; text-decoration:none; transition:0.3s; }
+.btn:hover { background:#ff4500; }
+.whatsapp-btn-order { background:#25D366; color:white; padding:15px 30px; font-weight:bold; border-radius:8px; text-decoration:none; transition:0.3s; }
+.whatsapp-btn-order:hover { background:#128c7e; }
+
+/* Footer */
+footer { background:#333; color:white; padding:30px 20px; text-align:center; }
+
+/* Responsive */
+@media (max-width:768px){
+    nav ul { display:none; }
+    .services-container { flex-direction:column; gap:15px; }
+    .header-content h1 { font-size:3rem; }
+    .header-content p { font-size:1.2rem; }
+}
